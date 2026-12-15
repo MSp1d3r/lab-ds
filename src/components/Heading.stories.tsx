@@ -8,7 +8,7 @@ export default {
         children: 'Loren ipsum',
         size: 'md',
     },
-    argType: {
+    argTypes: {
         size: {
             options: ['sm', 'md', 'lg'],
             control: {
