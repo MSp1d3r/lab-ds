@@ -6,7 +6,7 @@ export default {
     title: 'Components/Checkbox',
     component: Checkbox,
     args: {},
-    argType: {},
+    argTypes: {},
     decorators: [
         (story) => {
             return (
